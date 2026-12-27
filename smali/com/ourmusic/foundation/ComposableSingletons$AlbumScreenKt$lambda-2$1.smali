@@ -1,0 +1,162 @@
+.class final Lcom/ourmusic/foundation/ComposableSingletons$AlbumScreenKt$lambda-2$1;
+.super Ljava/lang/Object;
+.source "AlbumScreen.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# annotations
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/ourmusic/foundation/ComposableSingletons$AlbumScreenKt;
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    k = 0x3
+    mv = {
+        0x2,
+        0x0,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lkotlin/jvm/functions/Function2<",
+        "Landroidx/compose/runtime/Composer;",
+        "Ljava/lang/Integer;",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lcom/ourmusic/foundation/ComposableSingletons$AlbumScreenKt$lambda-2$1;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Lcom/ourmusic/foundation/ComposableSingletons$AlbumScreenKt$lambda-2$1;
+
+    invoke-direct {v0}, Lcom/ourmusic/foundation/ComposableSingletons$AlbumScreenKt$lambda-2$1;-><init>()V
+
+    sput-object v0, Lcom/ourmusic/foundation/ComposableSingletons$AlbumScreenKt$lambda-2$1;->INSTANCE:Lcom/ourmusic/foundation/ComposableSingletons$AlbumScreenKt$lambda-2$1;
+
+    return-void
+.end method
+
+.method constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 3
+
+    .line 91
+    check-cast p1, Landroidx/compose/runtime/Composer;
+
+    check-cast p2, Ljava/lang/Number;
+
+    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Lcom/ourmusic/foundation/ComposableSingletons$AlbumScreenKt$lambda-2$1;->invoke(Landroidx/compose/runtime/Composer;I)V
+
+    sget-object p1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object p1
+.end method
+
+.method public final invoke(Landroidx/compose/runtime/Composer;I)V
+    .registers 11
+
+    and-int/lit8 v0, p2, 0x3
+
+    const/4 v1, 0x2
+
+    if-ne v0, v1, :cond_10
+
+    .line 92
+    invoke-interface {p1}, Landroidx/compose/runtime/Composer;->getSkipping()Z
+
+    move-result v0
+
+    if-nez v0, :cond_c
+
+    goto :goto_10
+
+    :cond_c
+    invoke-interface {p1}, Landroidx/compose/runtime/Composer;->skipToGroupEnd()V
+
+    goto :goto_3f
+
+    :cond_10
+    :goto_10
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1f
+
+    const/4 v0, -0x1
+
+    const-string v1, "com.ourmusic.foundation.ComposableSingletons$AlbumScreenKt.lambda-2.<anonymous> (AlbumScreen.kt:91)"
+
+    const v2, 0x706eb940
+
+    invoke-static {v2, p2, v0, v1}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
+
+    :cond_1f
+    sget-object p2, Landroidx/compose/material/icons/Icons$AutoMirrored$Filled;->INSTANCE:Landroidx/compose/material/icons/Icons$AutoMirrored$Filled;
+
+    invoke-static {p2}, Landroidx/compose/material/icons/automirrored/filled/ArrowBackKt;->getArrowBack(Landroidx/compose/material/icons/Icons$AutoMirrored$Filled;)Landroidx/compose/ui/graphics/vector/ImageVector;
+
+    move-result-object v0
+
+    sget-object p2, Landroidx/compose/ui/graphics/Color;->Companion:Landroidx/compose/ui/graphics/Color$Companion;
+
+    invoke-virtual {p2}, Landroidx/compose/ui/graphics/Color$Companion;->getWhite-0d7_KjU()J
+
+    move-result-wide v3
+
+    const/16 v6, 0xc30
+
+    const/4 v7, 0x4
+
+    const-string/jumbo v1, "\ub4a4\ub85c"
+
+    const/4 v2, 0x0
+
+    move-object v5, p1
+
+    invoke-static/range {v0 .. v7}, Landroidx/compose/material3/IconKt;->Icon-ww6aTOc(Landroidx/compose/ui/graphics/vector/ImageVector;Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/runtime/Composer;II)V
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_3f
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->traceEventEnd()V
+
+    :cond_3f
+    :goto_3f
+    return-void
+.end method
